@@ -1,76 +1,39 @@
-# Hey there! I'm Dev Garg
+# Dev Garg
 
-<p align="center">
-  <a href="https://linkedin.com/in/dev-garg-073a671bb/" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
-  </a>
-    <a href="mailto:gargdev07@gmail.com" target="_blank">
-        <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Badge"/>
-    </a>
-</p>
+**Data Science · Applied Machine Learning · Software Engineering**
 
----
+I work across data analysis, statistical modelling, and software, turning questions into reproducible analysis and useful applications. I’m pursuing an integrated B.Tech in Data Science and MBA at NMIMS, Mumbai (Class of 2029).
 
-### About Me
+[Portfolio](https://gargdev07.github.io/dev-garg-portfolio/) · [LinkedIn](https://www.linkedin.com/in/dev-garg-073a671bb/) · [Email](mailto:gargdev738@gmail.com)
 
-I am an ambitious student pursuing a **5-Year Integrated B.Tech in Data Science & MBA** at **NMIMS (Narsee Monjee Institute of Management Studies), Mumbai** (Class of 2029). 
+> There's usually more to figure out.
 
-My academic journey is a unique combination of rigorous engineering and business strategy. I am passionate about bridging the gap between raw data science and business value -- building high-performance software systems and translating analytical findings into strategic decisions.
+## Featured work
 
-**Currently working on**: Full-stack analytical applications and probability-based simulators.
+### Data science and quantitative analysis
 
-**Fun fact**: I love modeling physical or real-world dynamics (like cricket matches) using probability distributions and Markov Chains!
+- [Trader Performance vs Market Sentiment](https://github.com/gargdev07/Trader-Performance-vs-Market-Sentiment) — Analyzes Hyperliquid trading activity alongside Bitcoin Fear & Greed regimes. The notebook covers data cleaning, feature engineering, trader segmentation, clustering, statistical tests, and predictive modelling.
+- [India Day Trader Skill](https://github.com/gargdev07/india-day-trader-skill) — An open-source set of Python-based research and workflow tools for NSE equities, including scanning, backtesting, risk checks, and dry-run order preparation. The repository documents its limitations and reports that no strategy has passed its validation gates.
 
-**Career Interests**: Data Science, Quantitative Business Analysis, Product Management, and Software Engineering.
----
-### Tech Stack & Skills
+### Data systems and applications
 
-**Languages and Frameworks**: Python, JavaScript, HTML5, CSS3, C++, FastAPI, React, Node.js
+- [Real Estate Listing & Market Analysis](https://github.com/gargdev07/real_estate_project) — FastAPI, PostgreSQL, and a web dashboard for ingesting and analyzing Indian property listings. The project README describes an ETL pipeline, indexed analytics, and a Docker-based setup.
+- [API Forge: DRF vs FastAPI](https://github.com/gargdev07/FastAPI-VS-DRF-Comparison) — A team prototype comparing equivalent APIs through a React interface. My documented contribution covers FastAPI routes and schemas, the shared API contract, health behavior, and benchmark coordination.
+- [IPL Match Simulator](https://github.com/gargdev07/ipl-simulator) — An interactive React application that models ball-by-ball T20 outcomes with state-dependent probabilities and match-phase adjustments.
 
-**Data Science and DevOps**: Pandas, NumPy, Scikit-Learn, PostgreSQL, Docker, Git, GitHub
+## Technical areas
 
----
+**Languages:** Python, SQL, JavaScript, C++  
+**Data and modelling:** pandas, NumPy, scikit-learn, statistical analysis, time series, simulation  
+**Applications:** FastAPI, Django REST Framework, React, PostgreSQL  
+**Tools:** Git, Docker, Jupyter
 
-### Highlighted Projects
+## About
 
-#### Real Estate Listing and Market Analysis System
-*A full-stack, high-throughput analytics system designed to parse, aggregate, and visualize Indian real estate listings.*
+I enjoy moving between analytical work and working software: exploring a dataset, testing an idea, and building an interface or tool that makes the result easier to use. My projects span quantitative analysis, data applications, probability-based simulation, and research prototypes.
 
-**Backend**: Optimized FastAPI application connected to a high-capacity PostgreSQL database.
-
-**Scalability**: Capable of seeding and running sub-second analytic queries over a dataset of 180,000+ records using indexed PostgreSQL materialized views.
-
-**Frontend**: Dynamic UI featuring interactive market analytics charts (built with pure HTML/CSS and Vanilla JS/Chart.js).
-
-**Skills Demonstrated**: Database Normalization, ETL Pipeline Performance, Materialized Views and Indexing, FastAPI Middleware.
-
-**Link**: [GitHub Repository](https://github.com/gargdev07/real_estate_project)
-
-#### IPL Simulator
-*An interactive web-based simulator modeling Indian Premier League matches using stochastic modeling.*
-
-**Algorithm**: Employs Markov Chain Transition Probability Matrices to simulate ball-by-ball run scoring and wickets.
-
-**Dynamic Simulation**: Adapts probabilities dynamically depending on team-specific playstyles (aggressive/conservative), current run rate requirements, and game phases (Powerplay, Middle, Death).
-
-**Frontend**: Modern, responsive dashboard engineered with React and Vite for smooth micro-animations and state transitions.
-
-**Skills Demonstrated**: Mathematical Modeling, Stochastic Processes, State Management, UI/UX Design.
-
-**Link**: [GitHub Repository](https://github.com/gargdev07/ipl-simulator)
-
----
-### GitHub Stats
-
-<p align="center">
-    <img src="https://github-readme-stats.vercel.app/api?username=gargdev07&show_icons=true&theme=calm&hide_border=false" alt="Dev's GitHub Stats" />
-    &nbsp;&nbsp;
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gargdev07&layout=compact&theme=calm&hide_border=false" alt="Dev's Top Languages" />
-</p>
+More about my work and interests is on my [portfolio](https://gargdev07.github.io/dev-garg-portfolio/).
 
 ---
 
-<p align="center">
-    Feel free to star my repositories if you find them interesting! Drop a line on LinkedIn if you want to collaborate on something cool.
-</p>
----
+*Project descriptions summarize the linked repositories. For team work, individual contributions are stated where documented.*
