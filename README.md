@@ -2,26 +2,26 @@
 
 **Data Science · Applied Machine Learning · Software Engineering**
 
-I’m an integrated B.Tech in Data Science and MBA student at NMIMS, Mumbai (Class of 2029). I work across data analysis, statistical modelling, and software, taking questions from raw data through reproducible analysis to useful applications.
+I’m pursuing an integrated B.Tech in Data Science and MBA at NMIMS, Mumbai (Class of 2029). I build analytical systems, explore uncertainty with statistical models, and turn ideas into working software.
 
 [Portfolio](https://gargdev07.github.io/dev-garg-portfolio/) · [LinkedIn](https://www.linkedin.com/in/dev-garg-073a671bb/) · [Email](mailto:gargdev738@gmail.com)
 
 > There's usually more to figure out.
 
-## Featured work
+## Selected work
 
 ### Data science and quantitative research
 
-- [Trader Performance vs Market Sentiment](https://github.com/gargdev07/Trader-Performance-vs-Market-Sentiment) — Notebook-based exploration of Hyperliquid trade activity across Bitcoin Fear & Greed regimes, using daily feature engineering, clustering, statistical tests, and a baseline classifier. The input datasets are not included, so the findings cannot be reproduced from a clean clone yet.
-- [India Day Trader Skill](https://github.com/gargdev07/india-day-trader-skill) — An open-source NSE research toolkit with scanning, backtesting, risk checks, and dry-run order workflows. Its documented validation results report that no strategy has passed the stated gates; it does not claim a proven trading edge.
+- [India Day Trader Skill](https://github.com/gargdev07/india-day-trader-skill) — An NSE research toolkit for market scanning, backtesting, risk checks, and dry-run order workflows. The repository documents its validation gates; no strategy has passed them, so the project makes no claim of a proven trading edge.
+- [Trader Performance vs Market Sentiment](https://github.com/gargdev07/Trader-Performance-vs-Market-Sentiment) — A notebook study of Hyperliquid trades across Bitcoin Fear & Greed regimes, with daily feature engineering, clustering, statistical tests, and a baseline classifier. The source datasets are not included, so a clean-clone reproduction is not yet possible.
+- [IPL Match Simulator](https://github.com/gargdev07/ipl-simulator) — A React simulator comparing the original hand-set model with outcome probabilities estimated from Cricsheet ball-by-ball data. The historical model trains on 2008–2025 and reports a separate 2026 holdout evaluation; it underestimates observed run rates and is an educational simulation, not a match predictor.
 
 ### Data systems and software
 
-- [Real Estate Listing & Market Analysis](https://github.com/gargdev07/real_estate_project) — FastAPI and PostgreSQL application for property listing workflows and market analytics, with a browser dashboard and Docker setup. Its CSV inputs are supplied separately; the seeder also creates synthetic transaction rows.
-- [API Forge: DRF vs FastAPI](https://github.com/gargdev07/FastAPI-VS-DRF-Comparison) — A team prototype comparing equivalent APIs through a React interface. My documented work covers FastAPI routes and schemas, the shared API contract, health behavior, and benchmark coordination.
-- [IPL Match Simulator](https://github.com/gargdev07/ipl-simulator) — An interactive React simulator for ball-by-ball T20 outcomes using fixed, hand-set profile and phase probabilities. It is an educational model, not a match prediction.
+- [Real Estate Listing & Market Analysis](https://github.com/gargdev07/real_estate_project) — A FastAPI and PostgreSQL application for listing workflows and market analytics, with a browser dashboard and Docker Compose setup. External CSVs are supplied separately, and synthetic transactions are clearly described in the repository.
+- [API Forge: DRF vs FastAPI](https://github.com/gargdev07/FastAPI-VS-DRF-Comparison) — A team prototype comparing equivalent APIs through a React interface. My documented work covers FastAPI routes and schemas, the shared API contract, health behavior, and benchmark coordination; performance results require interpretation within the project’s benchmark setup.
 
-## Technical areas
+## Technical toolkit
 
 - **Programming:** Python, SQL, JavaScript
 - **Data and modelling:** pandas, NumPy, scikit-learn, statistical analysis, time series, simulation
@@ -30,11 +30,11 @@ I’m an integrated B.Tech in Data Science and MBA student at NMIMS, Mumbai (Cla
 
 ## Research and exploration
 
-My projects explore quantitative finance, trader behavior, data applications, and probability-based modelling. I’m interested in how analytical methods can support practical decisions, and I’m currently exploring data applications and simulation workflows.
+I’m interested in quantitative finance, trader behavior, data applications, and probability-based modelling. Lately I’ve been working on reproducible data workflows and simulation methods, with a focus on making assumptions and evaluation visible.
 
 ## Beyond engineering
 
-I enjoy space and astronomy, markets, games, and good desserts. There’s usually another question worth investigating.
+I enjoy space and astronomy, markets, basketball, games, music, and good desserts. There’s usually another question worth investigating.
 
 ## Connect
 
