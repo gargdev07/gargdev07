@@ -38,6 +38,6 @@ I enjoy space and astronomy, markets, games, and good desserts. There’s usuall
 
 ## Connect
 
-[Portfolio](https://gargdev07.github.io/dev-garg-portfolio/) · [LinkedIn](https://www.linkedin.com/in/dev-garg-073a671bb/) · [Email](mailto:gargdev738@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/dev-garg-073a671bb/) · [Email](mailto:gargdev738@gmail.com)
 
 *Project summaries reflect the linked repositories. Individual responsibilities are stated for team work when documented.*
