@@ -4,7 +4,7 @@
 
 I’m an integrated B.Tech in Data Science and MBA student at NMIMS, Mumbai (Class of 2029). I work across data analysis, statistical modelling, and software, taking questions from raw data through reproducible analysis to useful applications.
 
-[Portfolio](https://gargdev07.github.io/dev-garg-portfolio/) · [LinkedIn](https://www.linkedin.com/in/dev-garg-073a671bb/) · [Email](mailto:gargdev738@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/dev-garg-073a671bb/) · [Email](mailto:gargdev738@gmail.com)
 
 > There's usually more to figure out.
 
