@@ -51,4 +51,3 @@ Space and astronomy, basketball, games, music and desserts are regular sources o
 ## Connect
 
 [LinkedIn](https://www.linkedin.com/in/dev-garg-073a671bb/) · [Email](mailto:gargdev738@gmail.com)
-
