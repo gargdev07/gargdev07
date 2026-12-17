@@ -50,6 +50,8 @@ These monthly graphics use GitHub’s public repository API. They exclude forks 
 
 I’m interested in quantitative finance, probabilistic simulation and reliable analytical systems. I look for ways to make assumptions, evaluation and uncertainty visible in the software.
 
+[CampusWayfinderXR contribution case study](https://github.com/gargdev07/dev-garg-portfolio/blob/main/docs/campus-wayfinding.md) covers my recorded work on navigation, pose-driven guidance and spatial routing validation within the university team.
+
 ## Beyond engineering
 
 Space and astronomy, basketball, games, music and desserts are regular sources of curiosity.
