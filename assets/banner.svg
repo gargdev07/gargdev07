@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<title id="title">Dev Garg</title><desc id="desc">Data science, applied machine learning and software engineering, illustrated with orbital data paths.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101827"/><stop offset="1" stop-color="#18354b"/></linearGradient>
+  <linearGradient id="line"><stop stop-color="#4dd6c4"/><stop offset="1" stop-color="#8faaff"/></linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#b8d5ed" stroke-opacity=".08"/></pattern>
+</defs>
+<rect width="1200" height="320" rx="18" fill="url(#bg)"/><rect width="1200" height="320" rx="18" fill="url(#grid)"/>
+<g fill="none" stroke="url(#line)" stroke-width="1.6" opacity=".75" transform="translate(935 158) rotate(-20)">
+<ellipse rx="206" ry="61"/><ellipse rx="166" ry="91"/><ellipse rx="122" ry="113"/>
+<path d="M-190 0H190M0 -125V125" stroke-dasharray="3 7" opacity=".5"/>
+</g>
+<g fill="#65e1d0"><circle cx="762" cy="209" r="5"/><circle cx="1083" cy="82" r="6"/><circle cx="926" cy="157" r="8"/></g>
+<g fill="#9fb4ff"><circle cx="1012" cy="240" r="4"/><circle cx="845" cy="68" r="4"/></g>
+<path d="M55 70H105" stroke="#65e1d0" stroke-width="4" stroke-linecap="round"/>
+<text x="52" y="165" fill="#f5f8fc" font-family="Arial,Helvetica,sans-serif" font-size="86" font-weight="700" letter-spacing="-3">Dev Garg</text>
+<text x="56" y="218" fill="#9fe4dd" font-family="Arial,Helvetica,sans-serif" font-size="27" font-weight="600">Data Science · Applied Machine Learning</text>
+<text x="56" y="255" fill="#cbd8eb" font-family="Arial,Helvetica,sans-serif" font-size="25">Software Engineering</text>
+</svg>
